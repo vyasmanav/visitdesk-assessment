@@ -6,6 +6,8 @@ A Hindi/English text simulation for a repair dispatch team. Ten booked visits, t
 
 ## Run in under a minute
 
+**Final submission step.** After installing the dependencies below, run `.\.venv\Scripts\python scripts/finalize_submission.py` from this folder. It prompts privately for your LangSmith API key if needed, publishes the two mock runs and verifies their success/failure states. It writes both review links into a new `VisitDesk-Final-Submission.zip` beside this folder. For a regional or multi-workspace account, configure the endpoint and workspace first as described under tracing. The current ZIP includes local run evidence. Public trace URLs are pending until this command completes with your account.
+
 From this directory with Python 3.11+:
 
 ```console
