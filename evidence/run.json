@@ -1,0 +1,562 @@
+{
+  "day": "2026-12-29",
+  "engine": "LangGraph · PostgreSQL + MongoDB",
+  "calls": [
+    {
+      "_id": "demo-01",
+      "visit_id": "V01",
+      "request": {
+        "visit_id": "V01",
+        "key": "7",
+        "reply": "",
+        "faq_reply": ""
+      },
+      "transcript": [
+        {
+          "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+        },
+        {
+          "customer_key": "7"
+        },
+        {
+          "agent": "That key is invalid. Please use 1, 2 or 3."
+        },
+        {
+          "agent": "No valid menu selection. Keep the original booking."
+        }
+      ],
+      "extracted": null,
+      "faq": null,
+      "decision": {
+        "outcome": "wrong_key",
+        "reason": "No valid menu selection. Keep the original booking.",
+        "handoff": false,
+        "priority": "normal",
+        "promoted": null
+      },
+      "path": [
+        "calling",
+        "decision",
+        "save"
+      ]
+    },
+    {
+      "_id": "demo-02",
+      "visit_id": "V02",
+      "request": {
+        "visit_id": "V02",
+        "key": "",
+        "reply": "",
+        "faq_reply": ""
+      },
+      "transcript": [
+        {
+          "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+        },
+        {
+          "customer_key": "(no answer)"
+        }
+      ],
+      "extracted": null,
+      "faq": null,
+      "decision": {
+        "outcome": "no_answer",
+        "reason": "No answer. Keep the reservation pending a follow-up.",
+        "handoff": false,
+        "priority": "normal",
+        "promoted": null
+      },
+      "path": [
+        "calling",
+        "decision",
+        "save"
+      ]
+    },
+    {
+      "_id": "demo-03",
+      "visit_id": "V03",
+      "request": {
+        "visit_id": "V03",
+        "key": "1",
+        "reply": "Actually, I will not be home",
+        "faq_reply": ""
+      },
+      "transcript": [
+        {
+          "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+        },
+        {
+          "customer_key": "1"
+        },
+        {
+          "agent": "Thank you for confirming."
+        },
+        {
+          "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+        },
+        {
+          "customer": "Actually, I will not be home"
+        },
+        {
+          "agent": "Availability changed. A person will clarify before releasing your booking."
+        }
+      ],
+      "extracted": {
+        "problem": "Actually, I will not be home",
+        "landmark": null,
+        "slot": null,
+        "intent": "unavailable"
+      },
+      "faq": null,
+      "decision": {
+        "outcome": "human_review",
+        "reason": "Availability changed. A person will clarify before releasing your booking.",
+        "handoff": true,
+        "priority": "normal",
+        "promoted": null
+      },
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "human_handoff",
+        "save"
+      ]
+    },
+    {
+      "_id": "demo-04",
+      "visit_id": "V04",
+      "request": {
+        "visit_id": "V04",
+        "key": "3",
+        "reply": "Come sometime after lunch, maybe",
+        "faq_reply": ""
+      },
+      "transcript": [
+        {
+          "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+        },
+        {
+          "customer_key": "3"
+        },
+        {
+          "agent": "Let's look for a new time."
+        },
+        {
+          "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+        },
+        {
+          "customer": "Come sometime after lunch, maybe"
+        },
+        {
+          "agent": "The time is uncertain. A person will confirm a specific slot."
+        }
+      ],
+      "extracted": {
+        "problem": "Come sometime after lunch, maybe",
+        "landmark": "lunch",
+        "slot": "11:00",
+        "intent": "vague"
+      },
+      "faq": null,
+      "decision": {
+        "outcome": "human_review",
+        "reason": "The time is uncertain. A person will confirm a specific slot.",
+        "handoff": true,
+        "priority": "normal",
+        "promoted": null
+      },
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "human_handoff",
+        "save"
+      ]
+    },
+    {
+      "_id": "demo-05",
+      "visit_id": "V05",
+      "request": {
+        "visit_id": "V05",
+        "key": "3",
+        "reply": "The fridge leaks; near Lotus Gate; 09:00",
+        "faq_reply": ""
+      },
+      "transcript": [
+        {
+          "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+        },
+        {
+          "customer_key": "3"
+        },
+        {
+          "agent": "Let's look for a new time."
+        },
+        {
+          "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+        },
+        {
+          "customer": "The fridge leaks; near Lotus Gate; 09:00"
+        },
+        {
+          "agent": "That time is full. The original booking is held while a person offers alternatives."
+        }
+      ],
+      "extracted": {
+        "problem": "The fridge leaks",
+        "landmark": "Lotus Gate",
+        "slot": "09:00",
+        "intent": "details"
+      },
+      "faq": null,
+      "decision": {
+        "outcome": "human_review",
+        "reason": "That time is full. The original booking is held while a person offers alternatives.",
+        "handoff": true,
+        "priority": "normal",
+        "promoted": null
+      },
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "human_handoff",
+        "save"
+      ]
+    },
+    {
+      "_id": "demo-06",
+      "visit_id": "V06",
+      "request": {
+        "visit_id": "V06",
+        "key": "1",
+        "reply": "There is a burning smell from the dryer",
+        "faq_reply": ""
+      },
+      "transcript": [
+        {
+          "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+        },
+        {
+          "customer_key": "1"
+        },
+        {
+          "agent": "Thank you for confirming."
+        },
+        {
+          "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+        },
+        {
+          "customer": "There is a burning smell from the dryer"
+        },
+        {
+          "agent": "An urgent appliance concern was reported. A human needs to review it."
+        }
+      ],
+      "extracted": {
+        "problem": "There is a burning smell from the dryer",
+        "landmark": "dryer",
+        "slot": "09:00",
+        "intent": "urgent"
+      },
+      "faq": null,
+      "decision": {
+        "outcome": "human_review",
+        "reason": "An urgent appliance concern was reported. A human needs to review it.",
+        "handoff": true,
+        "priority": "urgent",
+        "promoted": null
+      },
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "human_handoff",
+        "save"
+      ]
+    },
+    {
+      "_id": "demo-07",
+      "visit_id": "V07",
+      "request": {
+        "visit_id": "V07",
+        "key": "1",
+        "reply": "How much will the repair cost?",
+        "faq_reply": ""
+      },
+      "transcript": [
+        {
+          "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+        },
+        {
+          "customer_key": "1"
+        },
+        {
+          "agent": "Thank you for confirming."
+        },
+        {
+          "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+        },
+        {
+          "customer": "How much will the repair cost?"
+        },
+        {
+          "agent": "I do not have a verified answer. A person will follow up."
+        },
+        {
+          "agent": "The answer is missing from the service FAQ. A person will follow up."
+        }
+      ],
+      "extracted": {
+        "problem": "How much will the repair cost?",
+        "landmark": null,
+        "slot": null,
+        "intent": "question"
+      },
+      "faq": {
+        "source": null,
+        "answer": "I do not have a verified answer. A person will follow up."
+      },
+      "decision": {
+        "outcome": "human_review",
+        "reason": "The answer is missing from the service FAQ. A person will follow up.",
+        "handoff": true,
+        "priority": "normal",
+        "promoted": null
+      },
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "human_handoff",
+        "save"
+      ]
+    },
+    {
+      "_id": "demo-08",
+      "visit_id": "V08",
+      "request": {
+        "visit_id": "V08",
+        "key": "1",
+        "reply": "Do not call me again",
+        "faq_reply": ""
+      },
+      "transcript": [
+        {
+          "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+        },
+        {
+          "customer_key": "1"
+        },
+        {
+          "agent": "Thank you for confirming."
+        },
+        {
+          "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+        },
+        {
+          "customer": "Do not call me again"
+        },
+        {
+          "agent": "Your contact preference is saved. Future calls are blocked."
+        }
+      ],
+      "extracted": {
+        "problem": "Do not call me again",
+        "landmark": null,
+        "slot": "09:00",
+        "intent": "opt_out"
+      },
+      "faq": null,
+      "decision": {
+        "outcome": "opt_out",
+        "reason": "Your contact preference is saved. Future calls are blocked.",
+        "handoff": false,
+        "priority": "normal",
+        "promoted": null
+      },
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "save"
+      ]
+    },
+    {
+      "_id": "demo-09",
+      "visit_id": "V09",
+      "request": {
+        "visit_id": "V09",
+        "key": "2",
+        "reply": "",
+        "faq_reply": ""
+      },
+      "transcript": [
+        {
+          "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+        },
+        {
+          "customer_key": "2"
+        },
+        {
+          "agent": "Understood. I will cancel this visit."
+        },
+        {
+          "agent": "Your visit is cancelled and the slot is available for reassignment."
+        }
+      ],
+      "extracted": null,
+      "faq": null,
+      "decision": {
+        "outcome": "cancelled",
+        "reason": "Your visit is cancelled and the slot is available for reassignment.",
+        "handoff": false,
+        "priority": "normal",
+        "promoted": {
+          "visit": "W01",
+          "technician": "T3",
+          "slot": "14:00",
+          "reason": "Earliest waiting customer who pre-accepted this day and time."
+        }
+      },
+      "path": [
+        "calling",
+        "decision",
+        "save"
+      ]
+    },
+    {
+      "_id": "demo-10",
+      "visit_id": "V10",
+      "request": {
+        "visit_id": "V10",
+        "key": "1",
+        "reply": "फ्रिज ठंडा नहीं कर रहा है, शिव मंदिर के पास, 16:00",
+        "faq_reply": ""
+      },
+      "transcript": [
+        {
+          "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+        },
+        {
+          "customer_key": "1"
+        },
+        {
+          "agent": "Thank you for confirming."
+        },
+        {
+          "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+        },
+        {
+          "customer": "फ्रिज ठंडा नहीं कर रहा है, शिव मंदिर के पास, 16:00"
+        },
+        {
+          "agent": "Your technician visit is confirmed for 16:00."
+        }
+      ],
+      "extracted": {
+        "problem": "फ्रिज ठंडा नहीं कर रहा है",
+        "landmark": "शिव मंदिर के पास",
+        "slot": "16:00",
+        "intent": "details"
+      },
+      "faq": null,
+      "decision": {
+        "outcome": "confirmed",
+        "reason": "Your technician visit is confirmed for 16:00.",
+        "handoff": false,
+        "priority": "normal",
+        "promoted": null
+      },
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "save"
+      ]
+    }
+  ],
+  "schedule": [
+    {
+      "day": "2026-12-29",
+      "technician": "Anita",
+      "slot": "09:00",
+      "visit": "V01",
+      "customer": "Asha",
+      "status": "booked"
+    },
+    {
+      "day": "2026-12-29",
+      "technician": "Anita",
+      "slot": "11:00",
+      "visit": "V04",
+      "customer": "Tara",
+      "status": "booked"
+    },
+    {
+      "day": "2026-12-29",
+      "technician": "Anita",
+      "slot": "14:00",
+      "visit": "V07",
+      "customer": "Dev",
+      "status": "booked"
+    },
+    {
+      "day": "2026-12-29",
+      "technician": "Anita",
+      "slot": "16:00",
+      "visit": "V10",
+      "customer": "Aman",
+      "status": "confirmed"
+    },
+    {
+      "day": "2026-12-29",
+      "technician": "Farhan",
+      "slot": "09:00",
+      "visit": "V02",
+      "customer": "Ravi",
+      "status": "booked"
+    },
+    {
+      "day": "2026-12-29",
+      "technician": "Farhan",
+      "slot": "11:00",
+      "visit": "V05",
+      "customer": "Kabir",
+      "status": "booked"
+    },
+    {
+      "day": "2026-12-29",
+      "technician": "Farhan",
+      "slot": "14:00",
+      "visit": "V08",
+      "customer": "Nila",
+      "status": "booked"
+    },
+    {
+      "day": "2026-12-29",
+      "technician": "Leela",
+      "slot": "09:00",
+      "visit": "V03",
+      "customer": "Meera",
+      "status": "booked"
+    },
+    {
+      "day": "2026-12-29",
+      "technician": "Leela",
+      "slot": "11:00",
+      "visit": "V06",
+      "customer": "Isha",
+      "status": "booked"
+    },
+    {
+      "day": "2026-12-29",
+      "technician": "Leela",
+      "slot": "14:00",
+      "visit": "W01",
+      "customer": "Ria",
+      "status": "waitlist_booked"
+    }
+  ]
+}

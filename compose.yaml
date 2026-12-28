@@ -1,0 +1,26 @@
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: visitdesk
+      POSTGRES_USER: visitdesk
+      POSTGRES_PASSWORD: localdemo
+    ports: ["127.0.0.1:55432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U visitdesk"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  mongo:
+    image: mongo:8.0
+    ports: ["127.0.0.1:57017:27017"]
+    volumes: ["mongodata:/data/db"]
+    healthcheck:
+      test: ["CMD","mongosh","--quiet","--eval","db.adminCommand('ping').ok"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+volumes:
+  pgdata: {}
+  mongodata: {}

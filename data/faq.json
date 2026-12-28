@@ -1,0 +1,38 @@
+[
+  {
+    "id": "F01",
+    "terms": [
+      "inspection",
+      "diagnostic",
+      "checking",
+      "visit charge",
+      "जांच",
+      "जाँच",
+      "विजिट",
+      "jaanch",
+      "visit fee"
+    ],
+    "answer": "The mock inspection fee is INR 299. Parts and repair labour are quoted after diagnosis."
+  },
+  {
+    "id": "F02",
+    "terms": [
+      "payment",
+      "pay by",
+      "upi",
+      "bhugtan",
+      "भुगतान"
+    ],
+    "answer": "The mock service accepts UPI or cash after the visit."
+  },
+  {
+    "id": "F03",
+    "terms": [
+      "warranty",
+      "guarantee",
+      "वारंटी",
+      "गारंटी"
+    ],
+    "answer": "Mock repair labour carries a 30-day warranty for the same reported issue."
+  }
+]

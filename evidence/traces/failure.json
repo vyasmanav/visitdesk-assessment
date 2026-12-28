@@ -1,0 +1,81 @@
+{
+  "kind": "local LangSmith-compatible Run tree and LangChain callback events",
+  "case": "failure",
+  "input": {
+    "event_id": "trace-failure",
+    "visit_id": "UNKNOWN",
+    "key": "1",
+    "reply": "Fridge leaks; near Hall; 16:00"
+  },
+  "error": "Unknown visit ID",
+  "result": null,
+  "events": [
+    {
+      "event": "start",
+      "run_id": "01a2bb64-935b-77e2-99ec-2ab00086bf9b",
+      "parent": null,
+      "name": "VisitDesk repair call"
+    },
+    {
+      "event": "start",
+      "run_id": "01a2bb64-935d-722f-9b72-bb3cfaa72815",
+      "parent": "01a2bb64-935b-77e2-99ec-2ab00086bf9b",
+      "name": "calling"
+    },
+    {
+      "event": "error",
+      "run_id": "01a2bb64-935d-722f-9b72-bb3cfaa72815",
+      "parent": "01a2bb64-935b-77e2-99ec-2ab00086bf9b",
+      "error": "Unknown visit ID"
+    },
+    {
+      "event": "error",
+      "run_id": "01a2bb64-935b-77e2-99ec-2ab00086bf9b",
+      "parent": null,
+      "error": "Unknown visit ID"
+    }
+  ],
+  "run_tree": {
+    "id": "01a2bb64-935b-77e2-99ec-2ab00086bf9b",
+    "name": "VisitDesk repair call",
+    "start_time": "2026-12-28T06:44:20.443737Z",
+    "run_type": "chain",
+    "end_time": "2026-12-28T06:44:20.454888Z",
+    "inputs": {
+      "visit_id": "UNKNOWN",
+      "key": "1",
+      "reply": "Fridge leaks; near Hall; 16:00",
+      "faq_reply": "",
+      "event_id": "trace-failure"
+    },
+    "outputs": {},
+    "parent_run_id": null,
+    "tags": [],
+    "trace_id": "01a2bb64-935b-77e2-99ec-2ab00086bf9b",
+    "error": "ValueError('Unknown visit ID')",
+    "child_runs": [
+      {
+        "id": "01a2bb64-935d-722f-9b72-bb3cfaa72815",
+        "name": "calling",
+        "start_time": "2026-12-28T06:44:20.445293Z",
+        "run_type": "chain",
+        "end_time": "2026-12-28T06:44:20.448284Z",
+        "inputs": {
+          "event_id": "trace-failure",
+          "visit_id": "UNKNOWN",
+          "key": "1",
+          "reply": "Fridge leaks; near Hall; 16:00",
+          "faq_reply": ""
+        },
+        "outputs": {},
+        "parent_run_id": "01a2bb64-935b-77e2-99ec-2ab00086bf9b",
+        "tags": [
+          "graph:step:1"
+        ],
+        "trace_id": "01a2bb64-935b-77e2-99ec-2ab00086bf9b",
+        "error": "ValueError('Unknown visit ID')",
+        "child_runs": []
+      }
+    ]
+  }
+}

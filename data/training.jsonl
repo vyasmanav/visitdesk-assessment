@@ -1,0 +1,10 @@
+{"input":"The fridge leaks; near Lotus Gate; 09:00","output":{"intent":"details","problem":"The fridge leaks","landmark":"near Lotus Gate","slot":"09:00"}}
+{"input":"फ्रिज ठंडा नहीं कर रहा है, शिव मंदिर के पास, 16:00","output":{"intent":"details","problem":"फ्रिज ठंडा नहीं कर रहा है","landmark":"शिव मंदिर के पास","slot":"16:00"}}
+{"input":"Washing machine won't drain, opposite City Hall, 2 pm","output":{"intent":"details","problem":"Washing machine won't drain","landmark":"opposite City Hall","slot":"14:00"}}
+{"input":"Fridge thanda nahi kar raha, school ke paas, 11:00","output":{"intent":"details","problem":"Fridge thanda nahi kar raha","landmark":"school ke paas","slot":"11:00"}}
+{"input":"कॉल मत करना","output":{"intent":"opt_out","problem":null,"landmark":null,"slot":null}}
+{"input":"There is a burning smell from the dryer","output":{"intent":"urgent","problem":null,"landmark":null,"slot":null}}
+{"input":"Actually, I will not be home","output":{"intent":"unavailable","problem":null,"landmark":null,"slot":null}}
+{"input":"Come sometime after lunch, maybe","output":{"intent":"vague","problem":null,"landmark":null,"slot":null}}
+{"input":"मरम्मत में कितना खर्च आएगा?","output":{"intent":"question","problem":null,"landmark":null,"slot":null}}
+{"input":"AC makes a noise, near Green Park","output":{"intent":"details","problem":"AC makes a noise","landmark":"near Green Park","slot":null}}

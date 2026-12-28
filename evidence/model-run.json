@@ -1,0 +1,115 @@
+{
+  "model": "ollama:qwen2.5vl:7b",
+  "hindi_confirmation": {
+    "_id": "demo-10",
+    "visit_id": "V10",
+    "request": {
+      "visit_id": "V10",
+      "key": "1",
+      "reply": "फ्रिज ठंडा नहीं कर रहा है, शिव मंदिर के पास, 16:00",
+      "faq_reply": ""
+    },
+    "transcript": [
+      {
+        "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "customer_key": "1"
+      },
+      {
+        "agent": "Thank you for confirming."
+      },
+      {
+        "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+      },
+      {
+        "customer": "फ्रिज ठंडा नहीं कर रहा है, शिव मंदिर के पास, 16:00"
+      },
+      {
+        "agent": "Your technician visit is confirmed for 16:00."
+      }
+    ],
+    "extracted": {
+      "problem": "फ्रिज ठंडा नहीं कर रहा है",
+      "landmark": "शिव मंदिर के पास",
+      "slot": "16:00",
+      "intent": "details"
+    },
+    "faq": null,
+    "decision": {
+      "outcome": "confirmed",
+      "reason": "Your technician visit is confirmed for 16:00.",
+      "handoff": false,
+      "priority": "normal",
+      "promoted": null
+    },
+    "path": [
+      "calling",
+      "detail",
+      "decision",
+      "save"
+    ]
+  },
+  "supported_faq": {
+    "_id": "faq-followup",
+    "visit_id": "V10",
+    "request": {
+      "visit_id": "V10",
+      "key": "1",
+      "reply": "What is the inspection fee?",
+      "faq_reply": "Fridge leaks; near Lotus Gate; 16:00"
+    },
+    "transcript": [
+      {
+        "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "customer_key": "1"
+      },
+      {
+        "agent": "Thank you for confirming."
+      },
+      {
+        "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+      },
+      {
+        "customer": "What is the inspection fee?"
+      },
+      {
+        "agent": "The mock inspection fee is INR 299. Parts and repair labour are quoted after diagnosis."
+      },
+      {
+        "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+      },
+      {
+        "customer": "Fridge leaks; near Lotus Gate; 16:00"
+      },
+      {
+        "agent": "Your technician visit is confirmed for 16:00."
+      }
+    ],
+    "extracted": {
+      "problem": "Fridge leaks",
+      "landmark": "Lotus Gate",
+      "slot": "16:00",
+      "intent": "details"
+    },
+    "faq": {
+      "source": "F01",
+      "answer": "The mock inspection fee is INR 299. Parts and repair labour are quoted after diagnosis."
+    },
+    "decision": {
+      "outcome": "confirmed",
+      "reason": "Your technician visit is confirmed for 16:00.",
+      "handoff": false,
+      "priority": "normal",
+      "promoted": null
+    },
+    "path": [
+      "calling",
+      "detail",
+      "decision",
+      "save"
+    ]
+  }
+}

@@ -1,0 +1,628 @@
+{
+  "kind": "local LangSmith-compatible Run tree and LangChain callback events",
+  "case": "success",
+  "input": {
+    "event_id": "trace-success",
+    "visit_id": "V10",
+    "key": "1",
+    "reply": "Fridge leaks; near Hall; 16:00"
+  },
+  "error": null,
+  "result": {
+    "_id": "trace-success",
+    "visit_id": "V10",
+    "request": {
+      "visit_id": "V10",
+      "key": "1",
+      "reply": "Fridge leaks; near Hall; 16:00",
+      "faq_reply": ""
+    },
+    "transcript": [
+      {
+        "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "customer_key": "1"
+      },
+      {
+        "agent": "Thank you for confirming."
+      },
+      {
+        "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+      },
+      {
+        "customer": "Fridge leaks; near Hall; 16:00"
+      },
+      {
+        "agent": "Your technician visit is confirmed for 16:00."
+      }
+    ],
+    "extracted": {
+      "intent": "details",
+      "problem": "Fridge leaks",
+      "landmark": "near Hall",
+      "slot": "16:00"
+    },
+    "faq": null,
+    "decision": {
+      "outcome": "confirmed",
+      "reason": "Your technician visit is confirmed for 16:00.",
+      "handoff": false,
+      "priority": "normal",
+      "promoted": null
+    },
+    "path": [
+      "calling",
+      "detail",
+      "decision",
+      "save"
+    ]
+  },
+  "events": [
+    {
+      "event": "start",
+      "run_id": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5",
+      "parent": null,
+      "name": "VisitDesk repair call"
+    },
+    {
+      "event": "start",
+      "run_id": "01a2bb64-934e-73b6-ae6d-43e9acb64419",
+      "parent": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5",
+      "name": "calling"
+    },
+    {
+      "event": "start",
+      "run_id": "01a2bb64-934e-73b6-ae6d-43ea225fb76e",
+      "parent": "01a2bb64-934e-73b6-ae6d-43e9acb64419",
+      "name": "route"
+    },
+    {
+      "event": "end",
+      "run_id": "01a2bb64-934e-73b6-ae6d-43ea225fb76e",
+      "parent": "01a2bb64-934e-73b6-ae6d-43e9acb64419"
+    },
+    {
+      "event": "end",
+      "run_id": "01a2bb64-934e-73b6-ae6d-43e9acb64419",
+      "parent": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5"
+    },
+    {
+      "event": "start",
+      "run_id": "01a2bb64-934f-705f-8b2a-83b9288d357c",
+      "parent": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5",
+      "name": "detail"
+    },
+    {
+      "event": "end",
+      "run_id": "01a2bb64-934f-705f-8b2a-83b9288d357c",
+      "parent": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5"
+    },
+    {
+      "event": "start",
+      "run_id": "01a2bb64-9353-7785-a84a-9b813454da46",
+      "parent": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5",
+      "name": "decision"
+    },
+    {
+      "event": "start",
+      "run_id": "01a2bb64-9354-753c-af1b-0531f2826a09",
+      "parent": "01a2bb64-9353-7785-a84a-9b813454da46",
+      "name": "RunnableCallable"
+    },
+    {
+      "event": "end",
+      "run_id": "01a2bb64-9354-753c-af1b-0531f2826a09",
+      "parent": "01a2bb64-9353-7785-a84a-9b813454da46"
+    },
+    {
+      "event": "end",
+      "run_id": "01a2bb64-9353-7785-a84a-9b813454da46",
+      "parent": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5"
+    },
+    {
+      "event": "start",
+      "run_id": "01a2bb64-9354-753c-af1b-053242f334db",
+      "parent": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5",
+      "name": "save"
+    },
+    {
+      "event": "end",
+      "run_id": "01a2bb64-9354-753c-af1b-053242f334db",
+      "parent": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5"
+    },
+    {
+      "event": "end",
+      "run_id": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5",
+      "parent": null
+    }
+  ],
+  "run_tree": {
+    "id": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5",
+    "name": "VisitDesk repair call",
+    "start_time": "2026-12-28T06:44:20.428578Z",
+    "run_type": "chain",
+    "end_time": "2026-12-28T06:44:20.437583Z",
+    "inputs": {
+      "visit_id": "V10",
+      "key": "1",
+      "reply": "Fridge leaks; near Hall; 16:00",
+      "faq_reply": "",
+      "event_id": "trace-success"
+    },
+    "outputs": {
+      "event_id": "trace-success",
+      "visit_id": "V10",
+      "key": "1",
+      "reply": "Fridge leaks; near Hall; 16:00",
+      "faq_reply": "",
+      "transcript": [
+        {
+          "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+        },
+        {
+          "customer_key": "1"
+        },
+        {
+          "agent": "Thank you for confirming."
+        },
+        {
+          "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+        },
+        {
+          "customer": "Fridge leaks; near Hall; 16:00"
+        }
+      ],
+      "details": {
+        "intent": "details",
+        "problem": "Fridge leaks",
+        "landmark": "near Hall",
+        "slot": "16:00"
+      },
+      "outcome": "confirmed",
+      "reason": "Your technician visit is confirmed for 16:00.",
+      "priority": "normal",
+      "path": [
+        "calling",
+        "detail",
+        "decision"
+      ],
+      "promoted": null,
+      "cached": {
+        "_id": "trace-success",
+        "visit_id": "V10",
+        "request": {
+          "visit_id": "V10",
+          "key": "1",
+          "reply": "Fridge leaks; near Hall; 16:00",
+          "faq_reply": ""
+        },
+        "transcript": [
+          {
+            "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+          },
+          {
+            "customer_key": "1"
+          },
+          {
+            "agent": "Thank you for confirming."
+          },
+          {
+            "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+          },
+          {
+            "customer": "Fridge leaks; near Hall; 16:00"
+          },
+          {
+            "agent": "Your technician visit is confirmed for 16:00."
+          }
+        ],
+        "extracted": {
+          "intent": "details",
+          "problem": "Fridge leaks",
+          "landmark": "near Hall",
+          "slot": "16:00"
+        },
+        "faq": null,
+        "decision": {
+          "outcome": "confirmed",
+          "reason": "Your technician visit is confirmed for 16:00.",
+          "handoff": false,
+          "priority": "normal",
+          "promoted": null
+        },
+        "path": [
+          "calling",
+          "detail",
+          "decision",
+          "save"
+        ]
+      }
+    },
+    "parent_run_id": null,
+    "tags": [],
+    "trace_id": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5",
+    "error": null,
+    "child_runs": [
+      {
+        "id": "01a2bb64-934e-73b6-ae6d-43e9acb64419",
+        "name": "calling",
+        "start_time": "2026-12-28T06:44:20.430268Z",
+        "run_type": "chain",
+        "end_time": "2026-12-28T06:44:20.431058Z",
+        "inputs": {
+          "event_id": "trace-success",
+          "visit_id": "V10",
+          "key": "1",
+          "reply": "Fridge leaks; near Hall; 16:00",
+          "faq_reply": ""
+        },
+        "outputs": {
+          "path": [
+            "calling"
+          ],
+          "transcript": [
+            {
+              "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+            },
+            {
+              "customer_key": "1"
+            },
+            {
+              "agent": "Thank you for confirming."
+            },
+            {
+              "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+            },
+            {
+              "customer": "Fridge leaks; near Hall; 16:00"
+            }
+          ]
+        },
+        "parent_run_id": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5",
+        "tags": [
+          "graph:step:1"
+        ],
+        "trace_id": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5",
+        "error": null,
+        "child_runs": [
+          {
+            "id": "01a2bb64-934e-73b6-ae6d-43ea225fb76e",
+            "name": "route",
+            "start_time": "2026-12-28T06:44:20.430841Z",
+            "run_type": "chain",
+            "end_time": "2026-12-28T06:44:20.430989Z",
+            "inputs": {
+              "path": [
+                "calling"
+              ],
+              "transcript": [
+                {
+                  "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+                },
+                {
+                  "customer_key": "1"
+                },
+                {
+                  "agent": "Thank you for confirming."
+                },
+                {
+                  "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+                },
+                {
+                  "customer": "Fridge leaks; near Hall; 16:00"
+                }
+              ],
+              "event_id": "trace-success",
+              "visit_id": "V10",
+              "key": "1",
+              "reply": "Fridge leaks; near Hall; 16:00",
+              "faq_reply": ""
+            },
+            "outputs": {
+              "output": "detail"
+            },
+            "parent_run_id": "01a2bb64-934e-73b6-ae6d-43e9acb64419",
+            "tags": [
+              "seq:step:3"
+            ],
+            "trace_id": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5",
+            "error": null,
+            "child_runs": []
+          }
+        ]
+      },
+      {
+        "id": "01a2bb64-934f-705f-8b2a-83b9288d357c",
+        "name": "detail",
+        "start_time": "2026-12-28T06:44:20.431620Z",
+        "run_type": "chain",
+        "end_time": "2026-12-28T06:44:20.435361Z",
+        "inputs": {
+          "event_id": "trace-success",
+          "visit_id": "V10",
+          "key": "1",
+          "reply": "Fridge leaks; near Hall; 16:00",
+          "faq_reply": "",
+          "transcript": [
+            {
+              "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+            },
+            {
+              "customer_key": "1"
+            },
+            {
+              "agent": "Thank you for confirming."
+            },
+            {
+              "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+            },
+            {
+              "customer": "Fridge leaks; near Hall; 16:00"
+            }
+          ],
+          "path": [
+            "calling"
+          ]
+        },
+        "outputs": {
+          "details": {
+            "intent": "details",
+            "problem": "Fridge leaks",
+            "landmark": "near Hall",
+            "slot": "16:00"
+          },
+          "transcript": [
+            {
+              "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+            },
+            {
+              "customer_key": "1"
+            },
+            {
+              "agent": "Thank you for confirming."
+            },
+            {
+              "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+            },
+            {
+              "customer": "Fridge leaks; near Hall; 16:00"
+            }
+          ],
+          "path": [
+            "calling",
+            "detail"
+          ]
+        },
+        "parent_run_id": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5",
+        "tags": [
+          "graph:step:2"
+        ],
+        "trace_id": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5",
+        "error": null,
+        "child_runs": []
+      },
+      {
+        "id": "01a2bb64-9353-7785-a84a-9b813454da46",
+        "name": "decision",
+        "start_time": "2026-12-28T06:44:20.435829Z",
+        "run_type": "chain",
+        "end_time": "2026-12-28T06:44:20.436425Z",
+        "inputs": {
+          "event_id": "trace-success",
+          "visit_id": "V10",
+          "key": "1",
+          "reply": "Fridge leaks; near Hall; 16:00",
+          "faq_reply": "",
+          "transcript": [
+            {
+              "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+            },
+            {
+              "customer_key": "1"
+            },
+            {
+              "agent": "Thank you for confirming."
+            },
+            {
+              "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+            },
+            {
+              "customer": "Fridge leaks; near Hall; 16:00"
+            }
+          ],
+          "details": {
+            "intent": "details",
+            "problem": "Fridge leaks",
+            "landmark": "near Hall",
+            "slot": "16:00"
+          },
+          "path": [
+            "calling",
+            "detail"
+          ]
+        },
+        "outputs": {
+          "outcome": "confirmed",
+          "reason": "Your technician visit is confirmed for 16:00.",
+          "priority": "normal",
+          "promoted": null,
+          "path": [
+            "calling",
+            "detail",
+            "decision"
+          ]
+        },
+        "parent_run_id": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5",
+        "tags": [
+          "graph:step:3"
+        ],
+        "trace_id": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5",
+        "error": null,
+        "child_runs": [
+          {
+            "id": "01a2bb64-9354-753c-af1b-0531f2826a09",
+            "name": "RunnableCallable",
+            "start_time": "2026-12-28T06:44:20.436244Z",
+            "run_type": "chain",
+            "end_time": "2026-12-28T06:44:20.436388Z",
+            "inputs": {
+              "outcome": "confirmed",
+              "reason": "Your technician visit is confirmed for 16:00.",
+              "priority": "normal",
+              "promoted": null,
+              "path": [
+                "calling",
+                "detail",
+                "decision"
+              ],
+              "event_id": "trace-success",
+              "visit_id": "V10",
+              "key": "1",
+              "reply": "Fridge leaks; near Hall; 16:00",
+              "faq_reply": "",
+              "transcript": [
+                {
+                  "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+                },
+                {
+                  "customer_key": "1"
+                },
+                {
+                  "agent": "Thank you for confirming."
+                },
+                {
+                  "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+                },
+                {
+                  "customer": "Fridge leaks; near Hall; 16:00"
+                }
+              ],
+              "details": {
+                "intent": "details",
+                "problem": "Fridge leaks",
+                "landmark": "near Hall",
+                "slot": "16:00"
+              }
+            },
+            "outputs": {
+              "output": "save"
+            },
+            "parent_run_id": "01a2bb64-9353-7785-a84a-9b813454da46",
+            "tags": [
+              "seq:step:3"
+            ],
+            "trace_id": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5",
+            "error": null,
+            "child_runs": []
+          }
+        ]
+      },
+      {
+        "id": "01a2bb64-9354-753c-af1b-053242f334db",
+        "name": "save",
+        "start_time": "2026-12-28T06:44:20.436819Z",
+        "run_type": "chain",
+        "end_time": "2026-12-28T06:44:20.437319Z",
+        "inputs": {
+          "event_id": "trace-success",
+          "visit_id": "V10",
+          "key": "1",
+          "reply": "Fridge leaks; near Hall; 16:00",
+          "faq_reply": "",
+          "transcript": [
+            {
+              "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+            },
+            {
+              "customer_key": "1"
+            },
+            {
+              "agent": "Thank you for confirming."
+            },
+            {
+              "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+            },
+            {
+              "customer": "Fridge leaks; near Hall; 16:00"
+            }
+          ],
+          "details": {
+            "intent": "details",
+            "problem": "Fridge leaks",
+            "landmark": "near Hall",
+            "slot": "16:00"
+          },
+          "outcome": "confirmed",
+          "reason": "Your technician visit is confirmed for 16:00.",
+          "priority": "normal",
+          "path": [
+            "calling",
+            "detail",
+            "decision"
+          ],
+          "promoted": null
+        },
+        "outputs": {
+          "cached": {
+            "_id": "trace-success",
+            "visit_id": "V10",
+            "request": {
+              "visit_id": "V10",
+              "key": "1",
+              "reply": "Fridge leaks; near Hall; 16:00",
+              "faq_reply": ""
+            },
+            "transcript": [
+              {
+                "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+              },
+              {
+                "customer_key": "1"
+              },
+              {
+                "agent": "Thank you for confirming."
+              },
+              {
+                "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+              },
+              {
+                "customer": "Fridge leaks; near Hall; 16:00"
+              },
+              {
+                "agent": "Your technician visit is confirmed for 16:00."
+              }
+            ],
+            "extracted": {
+              "intent": "details",
+              "problem": "Fridge leaks",
+              "landmark": "near Hall",
+              "slot": "16:00"
+            },
+            "faq": null,
+            "decision": {
+              "outcome": "confirmed",
+              "reason": "Your technician visit is confirmed for 16:00.",
+              "handoff": false,
+              "priority": "normal",
+              "promoted": null
+            },
+            "path": [
+              "calling",
+              "detail",
+              "decision",
+              "save"
+            ]
+          }
+        },
+        "parent_run_id": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5",
+        "tags": [
+          "graph:step:4"
+        ],
+        "trace_id": "01a2bb64-934c-754c-bdea-2efa9f8bb3e5",
+        "error": null,
+        "child_runs": []
+      }
+    ]
+  }
+}

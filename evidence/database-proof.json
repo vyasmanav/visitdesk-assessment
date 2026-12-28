@@ -1,0 +1,180 @@
+{
+  "postgres_version": "PostgreSQL 17.5 on x86_64-windows, compiled by msvc-19.44.35209, 64-bit",
+  "mongo_version": "8.2.7",
+  "tomorrow_by_technician": [
+    {
+      "day": "2026-12-29",
+      "technician": "Anita",
+      "slot": "09:00",
+      "visit": "V01",
+      "customer": "Asha",
+      "status": "booked"
+    },
+    {
+      "day": "2026-12-29",
+      "technician": "Anita",
+      "slot": "11:00",
+      "visit": "V04",
+      "customer": "Tara",
+      "status": "booked"
+    },
+    {
+      "day": "2026-12-29",
+      "technician": "Anita",
+      "slot": "14:00",
+      "visit": "V07",
+      "customer": "Dev",
+      "status": "booked"
+    },
+    {
+      "day": "2026-12-29",
+      "technician": "Anita",
+      "slot": "16:00",
+      "visit": "V10",
+      "customer": "Aman",
+      "status": "confirmed"
+    },
+    {
+      "day": "2026-12-29",
+      "technician": "Farhan",
+      "slot": "09:00",
+      "visit": "V02",
+      "customer": "Ravi",
+      "status": "booked"
+    },
+    {
+      "day": "2026-12-29",
+      "technician": "Farhan",
+      "slot": "11:00",
+      "visit": "V05",
+      "customer": "Kabir",
+      "status": "booked"
+    },
+    {
+      "day": "2026-12-29",
+      "technician": "Farhan",
+      "slot": "14:00",
+      "visit": "V08",
+      "customer": "Nila",
+      "status": "booked"
+    },
+    {
+      "day": "2026-12-29",
+      "technician": "Leela",
+      "slot": "09:00",
+      "visit": "V03",
+      "customer": "Meera",
+      "status": "booked"
+    },
+    {
+      "day": "2026-12-29",
+      "technician": "Leela",
+      "slot": "11:00",
+      "visit": "V06",
+      "customer": "Isha",
+      "status": "booked"
+    },
+    {
+      "day": "2026-12-29",
+      "technician": "Leela",
+      "slot": "14:00",
+      "visit": "W01",
+      "customer": "Ria",
+      "status": "waitlist_booked"
+    }
+  ],
+  "saved_mongo_document": {
+    "_id": "demo-10",
+    "visit_id": "V10",
+    "request": {
+      "visit_id": "V10",
+      "key": "1",
+      "reply": "फ्रिज ठंडा नहीं कर रहा है, शिव मंदिर के पास, 16:00",
+      "faq_reply": ""
+    },
+    "transcript": [
+      {
+        "agent": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "customer_key": "1"
+      },
+      {
+        "agent": "Thank you for confirming."
+      },
+      {
+        "agent": "What is the appliance problem, nearby landmark and preferred time? Hindi or English is fine."
+      },
+      {
+        "customer": "फ्रिज ठंडा नहीं कर रहा है, शिव मंदिर के पास, 16:00"
+      },
+      {
+        "agent": "Your technician visit is confirmed for 16:00."
+      }
+    ],
+    "extracted": {
+      "problem": "फ्रिज ठंडा नहीं कर रहा है",
+      "landmark": "शिव मंदिर के पास",
+      "slot": "16:00",
+      "intent": "details"
+    },
+    "faq": null,
+    "decision": {
+      "outcome": "confirmed",
+      "reason": "Your technician visit is confirmed for 16:00.",
+      "handoff": false,
+      "priority": "normal",
+      "promoted": null
+    },
+    "path": [
+      "calling",
+      "detail",
+      "decision",
+      "save"
+    ]
+  },
+  "mongo_handoff_query_results": [
+    {
+      "_id": "demo-03",
+      "visit_id": "V03",
+      "decision": {
+        "reason": "Availability changed. A person will clarify before releasing your booking.",
+        "priority": "normal"
+      }
+    },
+    {
+      "_id": "demo-04",
+      "visit_id": "V04",
+      "decision": {
+        "reason": "The time is uncertain. A person will confirm a specific slot.",
+        "priority": "normal"
+      }
+    },
+    {
+      "_id": "demo-05",
+      "visit_id": "V05",
+      "decision": {
+        "reason": "That time is full. The original booking is held while a person offers alternatives.",
+        "priority": "normal"
+      }
+    },
+    {
+      "_id": "demo-06",
+      "visit_id": "V06",
+      "decision": {
+        "reason": "An urgent appliance concern was reported. A human needs to review it.",
+        "priority": "urgent"
+      }
+    },
+    {
+      "_id": "demo-07",
+      "visit_id": "V07",
+      "decision": {
+        "reason": "The answer is missing from the service FAQ. A person will follow up.",
+        "priority": "normal"
+      }
+    }
+  ],
+  "delivered_outbox": 10,
+  "model": "ollama:qwen2.5vl:7b"
+}
