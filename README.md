@@ -6,7 +6,7 @@ A Hindi/English text simulation for a repair dispatch team. Ten booked visits, t
 
 ## Run in under a minute
 
-**Final submission step.** After installing the dependencies below, run `.\.venv\Scripts\python scripts/finalize_submission.py` from this folder. It prompts privately for your LangSmith API key if needed, publishes the two mock runs and verifies their success/failure states. It writes both review links into a new `VisitDesk-Final-Submission.zip` beside this folder. For a regional or multi-workspace account, configure the endpoint and workspace first as described under tracing. The current ZIP includes local run evidence. Public trace URLs are pending until this command completes with your account.
+**Assessment traces:** [Successful visit confirmation](https://aws.smith.langchain.com/public/c175b070-05d6-48ba-9b90-84b053a78a7c/r) and [failed run with an unknown visit ID](https://aws.smith.langchain.com/public/ce74729e-bd2c-4d33-81f6-e0da24ff88c1/r). Both use synthetic customer data.
 
 From this directory with Python 3.11+:
 
@@ -70,7 +70,7 @@ The local captures in [success.json](evidence/traces/success.json) and [failure.
 .\.venv\Scripts\python scripts/traces.py --hosted --share --out evidence/traces
 ```
 
-The command uploads two synthetic runs to the **VisitDesk assessment** project, reads their terminal states back from LangSmith and writes both public review URLs to `evidence/traces/langsmith-links.json`. Without `--share` it writes workspace URLs. Include the generated file in your submission. Only the two synthetic calls are shared. The supplied package contains local captures.
+The command uploads two synthetic runs to the **VisitDesk assessment** project, reads their terminal states back from LangSmith and writes both public review URLs to `evidence/traces/langsmith-links.json`. Without `--share` it writes workspace URLs. The supplied package includes the two hosted URLs and the locally recorded graph events.
 
 ## Booking policy and persistence
 

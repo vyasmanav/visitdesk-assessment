@@ -12,35 +12,35 @@
   "events": [
     {
       "event": "start",
-      "run_id": "01a2bb64-935b-77e2-99ec-2ab00086bf9b",
-      "parent": null,
+      "run_id": "01a2c037-2538-7070-9b6e-99f3375a76aa",
+      "parent": "1c703c90-d738-440a-a703-4824c1b33010",
       "name": "VisitDesk repair call"
     },
     {
       "event": "start",
-      "run_id": "01a2bb64-935d-722f-9b72-bb3cfaa72815",
-      "parent": "01a2bb64-935b-77e2-99ec-2ab00086bf9b",
+      "run_id": "01a2c037-253a-73df-b5c8-896b0f4afe11",
+      "parent": "01a2c037-2538-7070-9b6e-99f3375a76aa",
       "name": "calling"
     },
     {
       "event": "error",
-      "run_id": "01a2bb64-935d-722f-9b72-bb3cfaa72815",
-      "parent": "01a2bb64-935b-77e2-99ec-2ab00086bf9b",
+      "run_id": "01a2c037-253a-73df-b5c8-896b0f4afe11",
+      "parent": "01a2c037-2538-7070-9b6e-99f3375a76aa",
       "error": "Unknown visit ID"
     },
     {
       "event": "error",
-      "run_id": "01a2bb64-935b-77e2-99ec-2ab00086bf9b",
-      "parent": null,
+      "run_id": "01a2c037-2538-7070-9b6e-99f3375a76aa",
+      "parent": "1c703c90-d738-440a-a703-4824c1b33010",
       "error": "Unknown visit ID"
     }
   ],
   "run_tree": {
-    "id": "01a2bb64-935b-77e2-99ec-2ab00086bf9b",
+    "id": "01a2c037-2538-7070-9b6e-99f3375a76aa",
     "name": "VisitDesk repair call",
-    "start_time": "2026-12-28T06:44:20.443737Z",
+    "start_time": "2026-12-29T05:12:49.208375Z",
     "run_type": "chain",
-    "end_time": "2026-12-28T06:44:20.454888Z",
+    "end_time": "2026-12-29T05:12:49.436584Z",
     "inputs": {
       "visit_id": "UNKNOWN",
       "key": "1",
@@ -51,15 +51,15 @@
     "outputs": {},
     "parent_run_id": null,
     "tags": [],
-    "trace_id": "01a2bb64-935b-77e2-99ec-2ab00086bf9b",
+    "trace_id": "01a2c037-2538-7070-9b6e-99f3375a76aa",
     "error": "ValueError('Unknown visit ID')",
     "child_runs": [
       {
-        "id": "01a2bb64-935d-722f-9b72-bb3cfaa72815",
+        "id": "01a2c037-253a-73df-b5c8-896b0f4afe11",
         "name": "calling",
-        "start_time": "2026-12-28T06:44:20.445293Z",
+        "start_time": "2026-12-29T05:12:49.211020Z",
         "run_type": "chain",
-        "end_time": "2026-12-28T06:44:20.448284Z",
+        "end_time": "2026-12-29T05:12:49.293227Z",
         "inputs": {
           "event_id": "trace-failure",
           "visit_id": "UNKNOWN",
@@ -68,11 +68,11 @@
           "faq_reply": ""
         },
         "outputs": {},
-        "parent_run_id": "01a2bb64-935b-77e2-99ec-2ab00086bf9b",
+        "parent_run_id": "01a2c037-2538-7070-9b6e-99f3375a76aa",
         "tags": [
           "graph:step:1"
         ],
-        "trace_id": "01a2bb64-935b-77e2-99ec-2ab00086bf9b",
+        "trace_id": "01a2c037-2538-7070-9b6e-99f3375a76aa",
         "error": "ValueError('Unknown visit ID')",
         "child_runs": []
       }
